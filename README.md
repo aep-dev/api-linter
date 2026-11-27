@@ -1,3 +1,7 @@
+> *DEPRECATED*: This repository is deprecated and has moved to [aep-dev/aep-monorepo](https://github.com/aep-dev/aep-monorepo).
+>
+> Active development for `api-linter` now lives in [aep-dev/aep-monorepo/api-linter](https://github.com/aep-dev/aep-monorepo/tree/main/api-linter).
+
 # AEP Protobuf Linter
 
 [![ci](https://github.com/aep-dev/api-linter/actions/workflows/ci.yaml/badge.svg)](https://github.com/aep-dev/api-linter/actions/workflows/ci.yaml)
